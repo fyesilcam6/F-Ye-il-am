@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
@@ -171,7 +172,7 @@ CHANNELS = [
     {
         "name": "F Yeşilçam",
         "key": "fmedya1",
-        "m3u": "https://raw.githubusercontent.com/mutlumedya/yayin2/refs/heads/main/action.m3u",
+        "m3u": "https://raw.githubusercontent.com/fyesilcam6/F-Ye-il-am/refs/heads/main/fmedya.m3u",
         "logo": "https://raw.githubusercontent.com/mutlumedya/benim/refs/heads/main/logo.png",
 
         "ads": [
